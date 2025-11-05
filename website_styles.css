@@ -1,0 +1,11 @@
+img {
+        width: 100px;
+        /* border-radius: 10px for the round edges */
+        border-radius: 50px;
+        /* border radius of half of the image width gives you a circle */
+        float: left;
+        margin-right: 10px;
+      }
+      .username {
+        font-weight: bold;
+      } -->
